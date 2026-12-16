@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite the paper as below."
+title: "False Perfection in Exoplanet Habitability Classification: code and results"
+type: software
+authors:
+  - family-names: Habib
+    given-names: Muhammad Haroon
+    affiliation: "COMSATS University Islamabad, Wah Campus"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.0.0"
+doi: "10.5281/zenodo.25290507"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/YOUR-GITHUB-USERNAME/habitability-leakage-audit"
+keywords:
+  - exoplanets
+  - habitability
+  - machine learning
+  - data leakage
+  - reproducibility
+  - Kepler
+  - TESS
+  - NASA Exoplanet Archive
+preferred-citation:
+  type: article
+  status: preprint
+  title: "False Perfection in Exoplanet Habitability Classification: A Circularity Audit of Machine-Learning Studies on NASA Kepler and TESS Catalogs"
+  authors:
+    - family-names: Habib
+      given-names: Muhammad Haroon
+      affiliation: "COMSATS University Islamabad, Wah Campus"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: "10.5281/zenodo.25290507"
