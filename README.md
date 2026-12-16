@@ -1,6 +1,6 @@
 # False perfection in exoplanet habitability classification
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/habitability-leakage-audit/blob/main/habitability_leakage_audit_colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/habitability-leakage-audit/blob/main/habitability_leakage_audit_colab.ipynb)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25290507.svg)](https://doi.org/10.5281/zenodo.25290507)
 
 Code, results and paper for **"False Perfection in Exoplanet Habitability Classification: A Circularity Audit of Machine-Learning Studies on NASA Kepler and TESS Catalogs"** by Muhammad Haroon Habib (COMSATS University Islamabad, Wah Campus), 2026.
