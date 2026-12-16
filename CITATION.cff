@@ -11,7 +11,7 @@ version: "1.0.0"
 doi: "10.5281/zenodo.25290507"
 date-released: "2026-12-16"
 license: MIT
-repository-code: "https://github.com/YOUR-GITHUB-USERNAME/habitability-leakage-audit"
+repository-code: "https://github.com/habitability-leakage-audit/habitability-leakage-audit"
 keywords:
   - exoplanets
   - habitability
